@@ -8,7 +8,8 @@
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 24px;
     overflow: hidden;
-    max-width: 380px;
+    width: 100%;
+    max-width: 100%;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     position: relative;
     animation: fadeInScale 0.6s ease-out backwards;
@@ -50,6 +51,28 @@
         0 0 0 1px rgba(0, 123, 255, 0.3);
 }
 
+.priorityCard {
+    border-color: rgba(0, 123, 255, 0.45);
+    box-shadow: 0 12px 36px rgba(0, 123, 255, 0.16);
+}
+
+.priorityLabel {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 6px 12px;
+    background: rgba(4, 21, 45, 0.88);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 123, 255, 0.5);
+    border-radius: 50px;
+    color: var(--color-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
 /* Card Glow */
 .cardGlow {
     position: absolute;
@@ -63,7 +86,7 @@
 .imageWrapper {
     position: relative;
     width: 100%;
-    height: 220px;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     background: linear-gradient(135deg, #19376d, #132a53);
 }
@@ -72,6 +95,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top center;
     transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -251,25 +275,28 @@
 /* Links */
 .links {
     display: flex;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
     padding-top: 16px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .link {
-    flex: 1;
+    flex: 1 1 auto;
+    min-width: 120px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 12px 20px;
+    padding: 11px 14px;
     border-radius: 12px;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     text-decoration: none;
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
+    white-space: nowrap;
 }
 
 .link span {
@@ -333,10 +360,6 @@
 @media screen and (max-width: 480px) {
     .container {
         max-width: 100%;
-    }
-
-    .imageWrapper {
-        height: 200px;
     }
 
     .content {

@@ -58,5 +58,14 @@
     "organization": "Udemy",
     "issueddate": "Jan, 2024",
     "imageSrc": "history/udemy.png"
+  },
+  {
+    "Certification": "Professional Diploma in Public Relations and PR Management",
+    "organization": "MTF Institute of Management, Technology and Finance (Udemy)",
+    "issueddate": "Mar 1, 2026",
+    "duration": "2.5 total hours",
+    "credentialId": "UC-c263df77-0cc5-4373-a4c6-7dce07b2aa85",
+    "credentialUrl": "https://ude.my/UC-c263df77-0cc5-4373-a4c6-7dce07b2aa85",
+    "imageSrc": "history/MTF.png"
   }
 ]

@@ -25,16 +25,18 @@ export const Projects = () => {
     return () => observer.disconnect();
   }, []);
 
-  // Get unique categories from projects
-  const categories = ['all', ...new Set(projects.flatMap(p => 
-    p.skills.slice(0, 2).map(s => s.toLowerCase())
-  ))];
+  const filterOptions = [
+    { id: 'all', label: 'All Projects', icon: '🌟', count: projects.length },
+    { id: 'web', label: 'Web Apps', icon: '🌐' },
+    { id: 'ai', label: 'AI & ML', icon: '🤖' },
+    { id: 'edtech', label: 'EdTech', icon: '🎓' },
+    { id: 'mobile', label: 'Mobile & Java', icon: '📱' },
+    { id: 'design', label: 'UI / UX', icon: '🎨' },
+  ];
 
-  const filteredProjects = filter === 'all' 
-    ? projects 
-    : projects.filter(p => 
-        p.skills.some(s => s.toLowerCase() === filter)
-      );
+  const filteredProjects = filter === 'all'
+    ? projects
+    : projects.filter(p => p.category === filter);
 
   return (
     <section 
@@ -53,35 +55,19 @@ export const Projects = () => {
 
       {/* Filter Tabs */}
       <div className={styles.filterContainer}>
-        <button
-          className={`${styles.filterBtn} ${filter === 'all' ? styles.active : ''}`}
-          onClick={() => setFilter('all')}
-        >
-          <span className={styles.filterIcon}>🌟</span>
-          <span>All Projects</span>
-          <span className={styles.filterCount}>{projects.length}</span>
-        </button>
-        <button
-          className={`${styles.filterBtn} ${filter === 'react' ? styles.active : ''}`}
-          onClick={() => setFilter('react')}
-        >
-          <span className={styles.filterIcon}>⚛️</span>
-          <span>React</span>
-        </button>
-        <button
-          className={`${styles.filterBtn} ${filter === 'python' ? styles.active : ''}`}
-          onClick={() => setFilter('python')}
-        >
-          <span className={styles.filterIcon}>🐍</span>
-          <span>Python</span>
-        </button>
-        <button
-          className={`${styles.filterBtn} ${filter === 'javascript' ? styles.active : ''}`}
-          onClick={() => setFilter('javascript')}
-        >
-          <span className={styles.filterIcon}>💻</span>
-          <span>JavaScript</span>
-        </button>
+        {filterOptions.map((option) => (
+          <button
+            key={option.id}
+            className={`${styles.filterBtn} ${filter === option.id ? styles.active : ''}`}
+            onClick={() => setFilter(option.id)}
+          >
+            <span className={styles.filterIcon}>{option.icon}</span>
+            <span>{option.label}</span>
+            {option.count !== undefined && (
+              <span className={styles.filterCount}>{option.count}</span>
+            )}
+          </button>
+        ))}
       </div>
 
       <div className={styles.projects}>
@@ -97,16 +83,16 @@ export const Projects = () => {
       {/* Stats Section */}
       <div className={styles.statsSection}>
         <div className={styles.statItem}>
-          <div className={styles.statNumber}>{projects.length}+</div>
-          <div className={styles.statLabel}>Academic & Personal Projects</div>
+          <div className={styles.statNumber}>{projects.length}</div>
+          <div className={styles.statLabel}>Total Projects</div>
         </div>
         <div className={styles.statItem}>
-          <div className={styles.statNumber}>10+</div>
-          <div className={styles.statLabel}>Technologies Explored</div>
+          <div className={styles.statNumber}>{projects.filter(p => p.liveUrl).length}</div>
+          <div className={styles.statLabel}>Live Websites</div>
         </div>
         <div className={styles.statItem}>
-          <div className={styles.statNumber}>3+</div>
-          <div className={styles.statLabel}>AI/ML Projects</div>
+          <div className={styles.statNumber}>{projects.filter(p => p.category === 'ai').length}</div>
+          <div className={styles.statLabel}>AI &amp; ML Projects</div>
         </div>
       </div>
     </section>

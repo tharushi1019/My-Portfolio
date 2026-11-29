@@ -1,47 +1,108 @@
 [
   {
-    "title": "BrandyBot - AI Branding Toolkit",
-    "imageSrc": "projects/brandybot.png",
-    "description": "AI-powered branding toolkit developed as a final-year project, featuring logo generation, brand guideline creation, mockup generation, and an interactive chatbot. Built using a full-stack architecture with AI model integration for practical branding use cases.",
+    "title": "AuraGlow – Clean Beauty E-Commerce Application",
+    "imageSrc": "projects/auraglow.jpg",
+    "description": "Clean beauty e-commerce web application featuring a personalized Skin Quiz, Routine Advisor, skincare/makeup/fragrance collections, LKR currency support, wishlist, and shopping cart.",
+    "skills": ["React", "JavaScript", "CSS3", "UI/UX Design"],
+    "category": "web",
+    "liveUrl": "https://auraglow-app.netlify.app/",
+    "sourceUrl": "https://github.com/tharushi1019/auraglow-app",
+    "featured": true,
+    "priority": true,
+    "badge": "Featured Project"
+  },
+  {
+    "title": "BrandyBot – AI Branding Toolkit",
+    "imageSrc": "projects/brandybot.jpg",
+    "description": "AI-powered branding toolkit developed as my final-year research project (published in HIRS 2025 Proceedings). Features conversational Logo AI, brand guideline generation, 3D mockup studio, and AI agent chat.",
     "skills": ["React", "Node.js", "FastAPI", "MongoDB", "Stable Diffusion", "Python"],
-    "demo": "https://drive.google.com/file/d/1hYFsx1ZcvMst_BY2XxWESsyE6sAzWLFC/view?usp=sharing",
-    "source": "https://github.com/tharushi1019/brandybot",
+    "category": "ai",
+    "liveUrl": "https://brandy-bot.netlify.app/",
+    "sourceUrl": "https://github.com/tharushi1019/brandybot",
+    "featured": true,
+    "priority": true,
+    "badge": "Final-Year Research Project"
+  },
+  {
+    "title": "Ceylon Bloom Café",
+    "imageSrc": "projects/ceylon-bloom-cafe.jpg",
+    "description": "Modern café website with table reservation, interactive menu exploration, story section, gallery, and contact pages crafted with a warm hospitality aesthetic.",
+    "skills": ["React", "JavaScript", "CSS3", "Responsive Design"],
+    "category": "web",
+    "liveUrl": "https://ceylon-bloom-cafe.netlify.app/",
+    "sourceUrl": "https://github.com/tharushi1019/ceylon-bloom-cafe",
+    "featured": true,
+    "priority": true,
+    "badge": "Featured Project"
+  },
+  {
+    "title": "EduInsights",
+    "imageSrc": "projects/eduinsights.png",
+    "description": "Academic analytics portal providing school performance dashboards, G.C.E. O/L and A/L results analysis, Grade 5 Scholarship tracking, term-test trends, and student reports.",
+    "skills": ["React", "JavaScript", "Data Analytics", "Web App"],
+    "category": "edtech",
+    "liveUrl": "https://edu-insights.vercel.app/",
+    "sourceUrl": "https://github.com/tharushi1019/edu-insights",
     "featured": true
+  },
+  {
+    "title": "CeylonCare",
+    "imageSrc": "projects/ceyloncare.jpg",
+    "description": "Intelligent agentic AI system for patient services automation, featuring a Streamlit portal with patient sign-in, clinical staff access, and persona-based evaluation.",
+    "skills": ["Python", "Streamlit", "Agentic AI", "Healthcare"],
+    "category": "ai",
+    "liveUrl": "https://ceyloncare-5w7xiutavyeuwc66djb7ey.streamlit.app/",
+    "sourceUrl": "https://github.com/tharushi1019/CeylonCare",
+    "featured": true
+  },
+  {
+    "title": "School Term-Test Marks Analysis",
+    "imageSrc": "projects/school-term-test.jpg",
+    "description": "Sinhala-language Progressive Web App (PWA) developed during my IT internship to record, store locally, and analyse school term-test and student examination marks.",
+    "skills": ["JavaScript", "PWA", "HTML5", "CSS3", "EdTech"],
+    "category": "edtech",
+    "liveUrl": "https://tharushi1019.github.io/school-term-test-analysis/",
+    "sourceUrl": "https://github.com/tharushi1019/school-term-test-analysis",
+    "featured": false
+  },
+  {
+    "title": "Machine Learning Based Academic Risk Prediction",
+    "imageSrc": "projects/academic-risk.png",
+    "description": "Academic performance risk prediction system using XGBoost and Random Forest with SHAP and LIME explainability. Related research published in HIRS 2025 Proceedings.",
+    "skills": ["Python", "XGBoost", "SHAP", "LIME", "Scikit-learn"],
+    "category": "ai",
+    "liveUrl": "https://25xpanhzgvp4rapp9pzhm6r.streamlit.app/",
+    "sourceUrl": "https://github.com/tharushi1019/Machine-Learning-for-Academic-Risk-Prediction",
+    "featured": true
+  },
+  {
+    "title": "Mental Health Model Training",
+    "imageSrc": "projects/mental-health.png",
+    "description": "Machine learning project focused on training and evaluating models using publicly available mental health datasets, including data preprocessing and exploratory analysis.",
+    "skills": ["Python", "Jupyter", "Machine Learning", "Pandas"],
+    "category": "ai",
+    "liveUrl": "https://mental-health-model-training-fgqtqv6kvfdykrgzjyptiu.streamlit.app/",
+    "sourceUrl": "https://github.com/tharushi1019/Mental-Health-Model-Training",
+    "featured": false
   },
   {
     "title": "GeoInsight Dashboard",
     "imageSrc": "projects/geoinsight.png",
     "description": "Geography-based data visualization dashboard built to aggregate and display data. Implements responsive UI, API integration, and real-time updates for analytical insights.",
     "skills": ["React", "MongoDB", "Tailwind CSS", "Node.js", "APIs", "Express"],
-    "demo": "https://drive.google.com/file/d/1ZzOWDPCJlo3UwifJnufyTcHVs-noDqeW/view?usp=sharing",
-    "source": "https://github.com/tharushi1019/GeoInsightDashboard",
+    "category": "web",
+    "videoUrl": "https://drive.google.com/file/d/1ZzOWDPCJlo3UwifJnufyTcHVs-noDqeW/view?usp=sharing",
+    "sourceUrl": "https://github.com/tharushi1019/GeoInsightDashboard",
     "featured": false
-  },
-  {
-    "title": "Mental Health Model Training",
-    "imageSrc": "projects/mental-health.png",
-    "description": "Machine learning project focused on training and evaluating models using publicly available mental health datasets. Includes data preprocessing, exploratory analysis, and model evaluation for academic learning purposes.",
-    "skills": ["Python", "Jupyter", "Machine Learning", "Pandas"],
-    "demo": "https://mental-health-model-training-fgqtqv6kvfdykrgzjyptiu.streamlit.app/",
-    "source": "https://github.com/tharushi1019/Mental-Health-Model-Training",
-    "featured": false
-  },
-  {
-    "title": "Academic Risk Prediction System",
-    "imageSrc": "projects/academic-risk.png",
-    "description": "Academic performance risk prediction system developed using machine learning models such as XGBoost and Random Forest. Incorporates SHAP and LIME techniques to improve model explainability and understanding.",
-    "skills": ["Python", "XGBoost", "SHAP", "LIME", "Scikit-learn"],
-    "demo": "https://25xpanhzgvp4rapp9pzhm6r.streamlit.app/",
-    "source": "https://github.com/tharushi1019/Machine-Learning-for-Academic-Risk-Prediction",
-    "featured": true
   },
   {
     "title": "HerVoice - Safety App",
     "imageSrc": "projects/hervoice.png",
     "description": "Mobile safety application developed to support UN SDG 5 (Gender Equality). Includes emergency alerts, live location sharing, SMS notifications, and Firebase-based authentication.",
     "skills": ["Java", "Android Studio", "Firebase", "Real-time DB"],
-    "demo": "https://youtu.be/H2vpi3nhKIs",
-    "source": "https://github.com/tharushi1019/HerVoice",
+    "category": "mobile",
+    "videoUrl": "https://youtu.be/H2vpi3nhKIs",
+    "sourceUrl": "https://github.com/tharushi1019/HerVoice",
     "featured": false
   },
   {
@@ -49,26 +110,29 @@
     "imageSrc": "projects/bakery-website.png",
     "description": "Complete bakery management system with website, admin panel, product catalog, and order tracking. Features CRUD operations and user authentication.",
     "skills": ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3"],
-    "demo": "https://youtu.be/2rAPrxtL0Sg",
-    "source": "https://github.com/tharushi1019/Bakery-Shop-Web",
+    "category": "web",
+    "videoUrl": "https://youtu.be/2rAPrxtL0Sg",
+    "sourceUrl": "https://github.com/tharushi1019/Bakery-Shop-Web",
     "featured": false
   },
   {
-      "title": "Lesson Planner System - Java",
-      "imageSrc": "projects/lesson-planner.png",
-      "description": "A Java-based lesson planner system using MVC architecture and MySQL. The system features a user login interface, lesson management, teacher management, and CRUD functionalities.",
-      "skills": ["Java", "MySQL", "Swing", "MVC"],
-      "demo": "https://youtu.be/SFTkt60iBoQ?si=vV6z-O1GXgtfQLVO",
-      "source": "https://github.com/tharushi1019/ITBIN-2211-0202",
-      "featured": false
+    "title": "Lesson Planner System - Java",
+    "imageSrc": "projects/lesson-planner.png",
+    "description": "A Java-based lesson planner system using MVC architecture and MySQL. The system features a user login interface, lesson management, teacher management, and CRUD functionalities.",
+    "skills": ["Java", "MySQL", "Swing", "MVC"],
+    "category": "mobile",
+    "videoUrl": "https://youtu.be/SFTkt60iBoQ?si=vV6z-O1GXgtfQLVO",
+    "sourceUrl": "https://github.com/tharushi1019/ITBIN-2211-0202",
+    "featured": false
   },
-{
-      "title": "Daily Mirror Website Redesign (Group)",
-      "imageSrc": "projects/daily-mirror-redesign.png",
-      "description": "A redesign of the Daily Mirror website focusing on improving UI/UX design, navigation, and user interaction. Implemented a modern, user-friendly layout while enhancing the responsiveness of the website.",
-      "skills": ["UI/UX Design", "Figma", "User Personas", "Wireframing"],
-      "demo": "https://drive.google.com/file/d/1shw4XGK8OqtAKoWu3tQ1TEPkIoLDo79t/view?usp=sharing",
-      "source": "https://www.figma.com/design/dR8owZfqFdsR9pYQPl5dDr/Redesign-DailyMirror.lk-Website?node-id=0-1&t=OfUL343zn0vdwUa1-1",
-      "featured": false
+  {
+    "title": "Daily Mirror Website Redesign (Group)",
+    "imageSrc": "projects/daily-mirror-redesign.png",
+    "description": "A redesign of the Daily Mirror website focusing on improving UI/UX design, navigation, and user interaction. Implemented a modern, user-friendly layout while enhancing responsiveness.",
+    "skills": ["UI/UX Design", "Figma", "User Personas", "Wireframing"],
+    "category": "design",
+    "videoUrl": "https://drive.google.com/file/d/1shw4XGK8OqtAKoWu3tQ1TEPkIoLDo79t/view?usp=sharing",
+    "designUrl": "https://www.figma.com/design/dR8owZfqFdsR9pYQPl5dDr/Redesign-DailyMirror.lk-Website?node-id=0-1&t=OfUL343zn0vdwUa1-1",
+    "featured": false
   }
 ]

@@ -291,11 +291,11 @@
 
 @media screen and (max-width: 480px) {
     .filterContainer {
-        flex-direction: column;
+        gap: 8px;
     }
 
     .filterBtn {
-        width: 100%;
-        justify-content: center;
+        padding: 8px 14px;
+        font-size: 13px;
     }
 }

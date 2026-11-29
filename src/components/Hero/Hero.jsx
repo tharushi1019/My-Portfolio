@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import styles from "./Hero.module.css";
+import { getImageUrl } from "../../utils";
 
 const Hero = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -20,9 +21,9 @@ const Hero = () => {
   }, []);
 
   const roles = [
-    "SE Undergraduate",
-    "Software Engineer (Web)",
-    "Full-Stack Web Developer"
+    "Software Developer",
+    "Web Developer",
+    "AI & EdTech Builder"
   ];
   const [currentRole, setCurrentRole] = useState(0);
 
@@ -65,12 +66,12 @@ const Hero = () => {
         </div>
         
         <p className={styles.description}>
-          Software Engineering undergraduate with hands-on experience building
-          <span className={styles.highlight}> modern web applications</span> using React,
-          Node.js, and REST APIs. Currently developing
-          <span className={styles.highlight}> BrandyBot</span>, a full-stack web application
-          with AI-assisted features as a final-year project.
-          Actively seeking <span className={styles.highlight}>Software Engineer Intern</span> opportunities.
+          I'm an aspiring <span className={styles.highlight}>software developer</span> with a background
+          in Information Technology and practical experience developing
+          <span className={styles.highlight}> web applications</span>,
+          <span className={styles.highlight}> AI-powered solutions</span>, and
+          <span className={styles.highlight}> educational technology projects</span>. I enjoy transforming
+          ideas into useful digital experiences through thoughtful design and modern development tools.
         </p>
 
         <div className={styles.ctaContainer}>
@@ -80,12 +81,16 @@ const Hero = () => {
               <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </a>
-
           <a
-            href="Tharushi_Nimnadi_CV.pdf"
-            download
+            href={`${import.meta.env.BASE_URL}Tharushi_Nimnadi_CV.pdf`}
+            download="Tharushi_Nimnadi_CV.pdf"
             className={styles.secondaryBtn}
           >
+            <svg className={styles.btnIcon} width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
             <span className={styles.btnText}>Download CV</span>
           </a>
         </div>
@@ -112,13 +117,13 @@ const Hero = () => {
         }}>
           <div className={styles.imageGlow}></div>
           <img 
-            src="/My-Portfolio/assets/hero/heroImage1.png"
-            alt="Tharushi Nimnadi - Software Engineering Undergraduate" 
+            src={getImageUrl("hero/heroImage1.png")}
+            alt="Tharushi Nimnadi - Software Developer" 
             className={styles.heroImg}
           />
           <div className={styles.floatingBadge}>
             <span className={styles.statusDot}></span>
-            <span>Open to Software Engineer Internships</span>
+            <span>Software Developer | Web & AI</span>
           </div>
         </div>
       </div>

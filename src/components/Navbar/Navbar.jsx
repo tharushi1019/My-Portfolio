@@ -11,7 +11,7 @@ export const Navbar = () => {
       setScrolled(window.scrollY > 50);
 
       // Update active section based on scroll position
-      const sections = ['about', 'experience', 'projects', 'contact'];
+      const sections = ['about', 'work-experience', 'experience', 'research', 'projects', 'contact'];
       const current = sections.find(section => {
         const element = document.getElementById(section);
         if (element) {
@@ -81,12 +81,32 @@ export const Navbar = () => {
             </li>
             <li>
               <a 
+                href="#work-experience"
+                onClick={(e) => handleNavClick(e, '#work-experience')}
+                className={activeSection === 'work-experience' ? styles.active : ''}
+              >
+                <span className={styles.menuIcon}>💼</span>
+                <span>Experience</span>
+              </a>
+            </li>
+            <li>
+              <a 
                 href="#experience"
                 onClick={(e) => handleNavClick(e, '#experience')}
                 className={activeSection === 'experience' ? styles.active : ''}
               >
                 <span className={styles.menuIcon}>💡</span>
                 <span>Skills</span>
+              </a>
+            </li>
+            <li>
+              <a 
+                href="#research"
+                onClick={(e) => handleNavClick(e, '#research')}
+                className={activeSection === 'research' ? styles.active : ''}
+              >
+                <span className={styles.menuIcon}>📚</span>
+                <span>Research</span>
               </a>
             </li>
             <li>

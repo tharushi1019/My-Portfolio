@@ -1,0 +1,42 @@
+[
+  {
+    "role": "IT Intern",
+    "organization": "Muruththettuwa Kanishta Vidyalaya",
+    "location": "Sri Lanka",
+    "period": "30 April 2026 – 30 October 2026",
+    "summary": "Completed a six-month IT internship at a government school, supporting the school's administrative and technical operations.",
+    "responsibilities": [
+      "Provided IT and technical support for school office operations.",
+      "Assisted with computer and laptop maintenance, printer setup, photocopying, and troubleshooting.",
+      "Configured and supported office Wi-Fi and networking equipment, including a fiber router repeater.",
+      "Installed and configured educational and administrative software, including aSc Timetable.",
+      "Assisted with examination paper preparation, document formatting, data entry, and Excel-based reporting.",
+      "Designed school timetables, labels, and administrative documents.",
+      "Worked with school data, CSV files, and database-related tasks.",
+      "Modified and maintained parts of the school's automated bell system.",
+      "Developed and supported small digital solutions to improve school activities."
+    ],
+    "projects": [
+      {
+        "title": "School Morning Motivation App",
+        "description": "React Native application featuring offline-first functionality, local data storage using AsyncStorage, notification functionality, and WhatsApp sharing.",
+        "tags": ["React Native", "AsyncStorage", "Offline-First", "Notifications"]
+      },
+      {
+        "title": "School Term-Test Marks Analysis PWA",
+        "description": "Web-based application published on GitHub Pages to help organise and analyse school term-test and student examination marks.",
+        "tags": ["PWA", "Web App", "Data Analysis", "GitHub Pages"]
+      },
+      {
+        "title": "Automated School Bell System",
+        "description": "Modified and maintained parts of the school's existing automated bell system for daily scheduling.",
+        "tags": ["System Maintenance", "Automation", "School Operations"]
+      },
+      {
+        "title": "TeachAssist Prototype & EdTech Solutions",
+        "description": "Developed and supported the TeachAssist prototype and other small educational technology solutions for school activities.",
+        "tags": ["EdTech", "Prototype", "Digital Solutions"]
+      }
+    ]
+  }
+]

@@ -1,62 +1,68 @@
 [
   {
-    "title": "React",
-    "imageSrc": "skills/react.png"
+    "category": "Frontend Development",
+    "icon": "🎨",
+    "items": [
+      { "title": "HTML5", "imageSrc": "skills/html.png" },
+      { "title": "CSS3", "imageSrc": "skills/css.png" },
+      { "title": "JavaScript", "imageSrc": "skills/javascript.png" },
+      { "title": "React.js", "imageSrc": "skills/react.png" },
+      { "title": "Vite" },
+      { "title": "Tailwind CSS" }
+    ]
   },
   {
-    "title": "JavaScript",
-    "imageSrc": "skills/javascript.png"
+    "category": "Backend Development",
+    "icon": "⚙️",
+    "items": [
+      { "title": "Node.js", "imageSrc": "skills/node.png" },
+      { "title": "Express.js" },
+      { "title": "FastAPI", "imageSrc": "skills/fastapi.png" },
+      { "title": "PHP", "imageSrc": "skills/php.png" },
+      { "title": "Java", "imageSrc": "skills/java.png" }
+    ]
   },
   {
-    "title": "Node.js",
-    "imageSrc": "skills/node.png"
+    "category": "Database & Backend Services",
+    "icon": "🗄️",
+    "items": [
+      { "title": "MySQL", "imageSrc": "skills/Mysql.png" },
+      { "title": "PostgreSQL" },
+      { "title": "MongoDB", "imageSrc": "skills/mongodb.png" },
+      { "title": "Supabase" },
+      { "title": "Firebase", "imageSrc": "skills/firebase.png" }
+    ]
   },
   {
-    "title": "Python",
-    "imageSrc": "skills/python.png"
+    "category": "AI & Machine Learning",
+    "icon": "🤖",
+    "items": [
+      { "title": "Python", "imageSrc": "skills/python.png" },
+      { "title": "Scikit-learn" },
+      { "title": "Pandas" },
+      { "title": "XGBoost" },
+      { "title": "Machine Learning" },
+      { "title": "Generative AI Integration" }
+    ]
   },
   {
-    "title": "HTML5",
-    "imageSrc": "skills/html.png"
+    "category": "Mobile Development",
+    "icon": "📱",
+    "items": [
+      { "title": "React Native" },
+      { "title": "Expo" },
+      { "title": "Android Studio" }
+    ]
   },
   {
-    "title": "CSS3",
-    "imageSrc": "skills/css.png"
-  },
-  {
-    "title": "MongoDB",
-    "imageSrc": "skills/mongodb.png"
-  },
-  {
-    "title": "MySQL",
-    "imageSrc": "skills/Mysql.png"
-  },
-  {
-    "title": "Firebase",
-    "imageSrc": "skills/firebase.png"
-  },
-  {
-    "title": "TensorFlow",
-    "imageSrc": "skills/tensorflow.png"
-  },
-  {
-    "title": "FastAPI",
-    "imageSrc": "skills/fastapi.png"
-  },
-  {
-    "title": "Git",
-    "imageSrc": "skills/git.png"
-  },
-  {
-    "title": "Figma",
-    "imageSrc": "skills/figma.png"
-  },
-  {
-    "title": "Java",
-    "imageSrc": "skills/java.png"
-  },
-  {
-    "title": "PHP",
-    "imageSrc": "skills/php.png"
+    "category": "Tools & Design",
+    "icon": "🛠️",
+    "items": [
+      { "title": "Git", "imageSrc": "skills/git.png" },
+      { "title": "GitHub" },
+      { "title": "Figma", "imageSrc": "skills/figma.png" },
+      { "title": "VS Code" },
+      { "title": "Postman" }
+    ]
   }
 ]

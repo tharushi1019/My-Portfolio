@@ -205,7 +205,7 @@
 }
 
 .ctaCard {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    background: linear-gradient(135deg, #0056b3, var(--color-primary));
     border-radius: 24px;
     padding: 50px;
     display: flex;
@@ -288,17 +288,25 @@
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
 }
 
 .cvButton {
-  background: transparent;
-  border: 2px solid var(--accent);
-  color: var(--accent);
+  background: rgba(255, 255, 255, 0.12);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  color: var(--color-text);
+  box-shadow: none;
 }
 
 .cvButton:hover {
-  background: var(--accent);
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #fff;
   color: #fff;
+}
+
+.cvButton:hover svg {
+  transform: translateY(3px);
 }
 
 /* Footer */
@@ -399,6 +407,10 @@
         flex-direction: column;
         text-align: center;
     }
+
+    .ctaActions {
+        justify-content: center;
+    }
 }
 
 @media screen and (max-width: 768px) {
@@ -432,5 +444,28 @@
         right: 20px;
         width: 45px;
         height: 45px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .contactCard {
+        padding: 18px 16px;
+        gap: 14px;
+    }
+
+    .cardIcon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .ctaActions {
+        width: 100%;
+    }
+
+    .ctaButton {
+        width: 100%;
+        justify-content: center;
+        padding: 15px 24px;
+        font-size: 16px;
     }
 }
